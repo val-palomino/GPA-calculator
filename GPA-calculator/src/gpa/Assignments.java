@@ -26,6 +26,15 @@ public class Assignments {
     public void setWeight(double weight){
         this.weight = weight;
     }
+    public void setName(String name) { 
+        this.name = name; 
+    }
+    public void setScore(double score) { 
+        this.score = score; 
+    }
+    public void setMaxScore(double maxScore) { 
+        this.maxScore = maxScore; 
+    }
     public double getPercentage(){
         if(maxScore == 0){
             return 0;
